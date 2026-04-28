@@ -1,0 +1,47 @@
+{
+  "heading": "SE6_Poetry Analysis Part II(Writing)",
+  "topics": [
+    {
+      "heading": "Poetry Analysis Part II(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Embody”, which means - To give tangible or visible form to an idea, quality, or feeling; to represent or personify.",
+          "text_area": "",
+          "answer": ["The monument was built to embody the nation’s resilience after years of struggle."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Contingent”, which means - Dependent on certain conditions or circumstances; possible but not guaranteed.",
+          "text_area": "",
+          "answer": ["The team’s success was contingent on securing enough funding for the project."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Canonised”, which means - Officially declared a saint by the Church; more broadly, treated as sacred, authoritative, or universally accepted.",
+          "text_area": "",
+          "answer": ["Mother Teresa was canonised by the Church for her lifelong service to the poor."]
+        },
+        
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Write a 12-line poem, with an ABCABC rhyme scheme.",
+          "text_area": "",
+          "answer": [""]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>Answer the following questions (based on the poem you read in the MCQs) in your own words:</b><ol><li>How does the shadow grow differently from that of proper children?</li><li>What comparison is used to describe how the shadow grows taller?</li><li>Why does the speaker say the shadow makes a fool of him?</li><li>Why does the speaker call the shadow a coward?</li><li>What did the speaker notice early in the morning? Where was the shadow when the speaker woke up?</li></ol>",
+
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
